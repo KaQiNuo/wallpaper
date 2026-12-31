@@ -1,5 +1,5 @@
 ## Bing Wallpaper
-![](https://cn.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_UHD.jpg&w=1000)Today: [Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)](https://cn.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_UHD.jpg)
+![](https://cn.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_UHD.jpg&w=1000)Today: [Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)](https://cn.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_UHD.jpg)
 |      |      |      |
 | :----: | :----: | :----: |
 |![](https://cn.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-31 [download 4k](https://cn.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_UHD.jpg)|![](https://cn.bing.com/th?id=OHR.BoholHills_EN-US7945485029_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-30 [download 4k](https://cn.bing.com/th?id=OHR.BoholHills_EN-US7945485029_UHD.jpg)|![](https://cn.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-29 [download 4k](https://cn.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_UHD.jpg)|
